@@ -6,4 +6,3 @@
     </ul>
 </li>
 </ul>
- ** http://www.example.org |[[Image:example.png]] 
