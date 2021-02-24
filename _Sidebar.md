@@ -1,8 +1,8 @@
 <ul>
   <li>JS
     <ul>
-     [[Loops compared]]
-      <li>Sub-page two</li>
+    <li>  [[Loops compared]] </li>
+      <li>[[Functions explained]]</li>
     </ul>
 </li>
 </ul>
