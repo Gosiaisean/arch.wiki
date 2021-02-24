@@ -1,7 +1,7 @@
 <ul>
   <li>JS
     <ul>
-     [[Loops compared]](https://github.com/Gosiaisean/arch/wiki/JS)
+     [[Loops compared]]
       <li>Sub-page two</li>
     </ul>
 </li>
