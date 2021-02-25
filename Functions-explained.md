@@ -15,6 +15,11 @@
 *Can not be used as constructors.
 * Can not use yield, within its body.
 
+## function declaration
+`function calcRectArea(width, height) {`
+  `return width * height;`
+`}`
+
 # Convert regular to arrow:
 Traditional Function
 `function (a){`
@@ -32,3 +37,8 @@ Traditional Function
 
  3. Remove the argument parentheses
 `a => a + 100;`
+
+
+## Questions
+1. dfference between function expression and decalrartion
+2. what is anonymuous function.
