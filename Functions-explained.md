@@ -25,6 +25,8 @@
   `return width * height;`
 `}`
 
+## Generator function
+It is a function that can be stoped in the middle and after some event it can go back and pickup from the place it stopped.
 # Convert regular to arrow:
 Traditional Function
 `function (a){`
