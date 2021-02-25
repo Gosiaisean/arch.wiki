@@ -1,3 +1,8 @@
+## Function in JS
+* Every function in JavaScript is a **Function **object.
+* To return a value other than the default, a function must have a **return **statement. A function without a return statement will return a default value. 
+* The parameters of a function call are the function's **arguments**. Arguments are passed to functions by **value**. 
+
 ## Function expression 
 `const getRectArea = function(width, height) {`
   `return width * height;`
@@ -40,5 +45,24 @@ Traditional Function
 
 
 ## Questions
-1. dfference between function expression and decalrartion
+1. dfference between function expression and decalrartion:
+* name - Function expresion doesnt need name (it will be anonymous function)
+* hoisting - F.expr are not hoisted unlike F.declar.
 2. what is anonymuous function.
+3. Difference between method and function.
+* Function can be called by its name, method is property of object:
+### Function
+`function functionName(parameters) {`
+    `// Content`
+`}`
+
+### Method
+<br/>
+
+`object = {
+    methodName: function() {
+        // Content
+    }
+};object.methodName()`
+
+4. When to use each function 
